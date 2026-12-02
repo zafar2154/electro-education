@@ -35,24 +35,6 @@ export const team: TeamMember[] = [
     tier: 'dosen',
   },
   {
-    id: 'jati-kinsela',
-    name: 'Jati Kinsela B.',
-    role: 'S1 Teknik Elektro',
-    description:
-      'Program Studi S1-Teknik Elektro dengan penjurusan Elektronika Kendali. Berkompetensi di bidang SCADA, Internet of Things, dan UI/UX Design.',
-    photo: '/images/team/jati.JPG',
-    tier: 'mahasiswa',
-  },
-  {
-    id: 'mutiara-putri',
-    name: 'Mutiara Putri R.D',
-    role: 'S1 Teknik Elektro',
-    description:
-      'Program Studi S1-Teknik Elektro dengan penjurusan Elektronika Kendali. Senang mempelajari hal baru dan tertarik dengan perkembangan teknologi.',
-    photo: '/images/team/Muti.jpg',
-    tier: 'mahasiswa',
-  },
-  {
     id: 'dimas-pratama',
     name: 'Dimas Pratama',
     role: 'S1 Teknik Elektro',
